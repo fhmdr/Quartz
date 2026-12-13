@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: 4213260017fahmi.github.io/Quartz
+  baseUrl: fhmdr.github.io/quartz
   ignorePatterns:
     - private
     - templates
